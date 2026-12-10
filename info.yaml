@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
 title: "4-bit Registered Adder"
-author: "Juan Sebastian Moya-Baquero"
+author: "Robby Kurniawan Harahap"
 discord: ""
 description: "4-bit synchronous binary adder with carry-in and carry-out"
 language: "Verilog"
